@@ -1,0 +1,36 @@
+/**
+ * レピちゃん集会サイトの設定ファイル。
+ * 本番版の集会ページには、開発中に使用していた合言葉の門はありません。
+ */
+
+/* スタッフ専用ページは本番版に含みません。Cloudflare Access で認証する別パッケージで運用します。 */
+
+/** 集会の基本情報。開催日は固定ではないため、次回日付の自動計算は行いません。 */
+export const GATHERING = {
+  frequency: '月に一回',
+  startTime: '22:00',
+  hashtag: '#レピちゃん集会',
+} as const
+
+/**
+ * 次回開催の日時です。開催のたびに、この1か所だけを書き換えてください。
+ * date は「2026.12.12」のように年月日をドット区切りで記載します（曜日は自動で表示されます）。
+ * 次回が未定の場合は date を空欄（''）にすると、「月に一回」の表示に戻ります。
+ */
+export const NEXT_GATHERING = {
+  date: '2026.12.12',
+  time: '22:00',
+}
+
+/** BOOTH — レピ Repi */
+export const BOOTH_URL = 'https://booth.pm/ja/items/9016663'
+
+/** VRChatグループ（集会への参加先） */
+export const VRCHAT_GROUP_URL = 'https://vrc.group/REPI.9762'
+
+/** X — 推奨ハッシュタグ「#レピちゃん集会」の検索 */
+export const X_HASHTAG_URL =
+  'https://x.com/search?q=%23%E3%83%AC%E3%83%94%E3%81%A1%E3%82%83%E3%82%93%E9%9B%86%E4%BC%9A&src=hashtag_click'
+
+/** Discord */
+export const DISCORD_URL = 'https://discord.gg/S93mVvz9h4'
