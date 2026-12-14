@@ -18,7 +18,7 @@ export const GATHERING = {
  * 次回が未定の場合は date を空欄（''）にすると、「月に一回」の表示に戻ります。
  */
 export const NEXT_GATHERING = {
-  date: '2026.12.12',
+  date: '2027.01.16',
   time: '22:00',
 }
 
